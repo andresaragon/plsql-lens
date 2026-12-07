@@ -1,12 +1,12 @@
 {
- "engine_sha256": "1129ca4fb4b54050b3fe261547edbead8a1fe9f0f06d76ae718446fa12a0131e",
+ "engine_sha256": "a42e37713f477e23c2e2216279789a9352422ac561a43c263f8e81a6e530380b",
  "files": {
   "docs/rules.md": "ee676f02b8c196f69e63a91406f2c34939cc29981437dec5ee1b388f0604970e",
   "src/plsql_lens/parser/__init__.py": "5d8e16d507e6d661541a99ddf0da3a4fd763e15c818eddd19ce380b4726a8df4",
   "src/plsql_lens/parser/ir.py": "ec05073d5fea66ed8ac7e8d8581311f8f51b5494870108a800c0cbe66bc61f91",
-  "src/plsql_lens/parser/lexer.py": "d1c0449be0a07cae3eb9011b0752fb878f34aeecb1cd892998a0008496560149",
+  "src/plsql_lens/parser/lexer.py": "ebc9696cd9a5251353d878c465b7471925ec8d76f46f56db2a584476a834b1aa",
   "src/plsql_lens/parser/statements.py": "4bc24b3e5691c39a8f79b1929c1cb89da2b2a6f84b87200fccb6342898922eaf",
-  "src/plsql_lens/parser/structure.py": "2e9ef0b7bcdae991ed9b2ee5eab79539ed0676b7bdda7322b430e286c1dedce4",
+  "src/plsql_lens/parser/structure.py": "22673b8264c8e0e852215f4240f326d0c640da497008b98e2daac5e161f7f10e",
   "src/plsql_lens/rules/__init__.py": "299f2eadcfa3a699931921dff69a936e9449357ee16f0af276f2389fff1729bf",
   "src/plsql_lens/rules/model.py": "3b5e3d5a05e87f5a807a7759f8c56e802a329e98dfb67593697ef9ef2fb78916",
   "src/plsql_lens/rules/output.py": "7f4e7bfd08ea94103d2e3f661e6d763218abb956b944b44389cc59f6a6c701e5",
