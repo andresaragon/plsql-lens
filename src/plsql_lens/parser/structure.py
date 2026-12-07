@@ -185,9 +185,11 @@ class _Parser:
                 continue
             name, rest = g[0].text, g[1:]
             modes: list[str] = []
-            while rest and rest[0].kind == IDENT and rest[0].text in _MODES:
-                modes.append(rest[0].text)
-                rest = rest[1:]
+            k = 0
+            while k < len(rest) and rest[k].kind == IDENT and rest[k].text in _MODES:
+                modes.append(rest[k].text)
+                k += 1
+            rest = rest[k:]
             has_default = False
             type_toks = []
             for tok in rest:
